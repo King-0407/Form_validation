@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PAN Card Application Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <form id="panForm">
+    <h2>PAN Card Application</h2>
+
+    <label>Full Name</label>
+    <input type="text" id="fullname" placeholder="Enter full name">
+    <div class="error" id="nameError"></div>
+
+    <label>Email ID</label>
+    <input type="email" id="email" placeholder="Enter KPRIET email">
+    <div class="error" id="emailError"></div>
+
+    <label>Phone Number</label>
+    <input type="text" id="phone" placeholder="9876543210 or +91-9876543210">
+    <div class="error" id="phoneError"></div>
+
+    <label>Zip Code / PIN Code</label>
+    <input type="text" id="zipcode" placeholder="6-digit PIN code">
+    <div class="error" id="zipError"></div>
+
+    <label>Date of Birth</label>
+    <input type="date" id="dob">
+    <div class="error" id="dobError"></div>
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter password">
+    <div class="error" id="passError"></div>
+
+    <label>Confirm Password</label>
+    <input type="password" id="confirmPassword" placeholder="Re-enter password">
+    <div class="error" id="confirmError"></div>
+
+    <button type="submit">Submit Application</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
